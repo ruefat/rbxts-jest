@@ -1,7 +1,7 @@
 {
   "name": "@rbxts/rbxts-jest",
-  "version": "1.0.0",
-  "description": "",
+  "version": "0.0.1",
+  "description": "rbxts-jest is a testing library for Roblox-TS",
   "main": "out/init.lua",
   "scripts": {
     "build": "rbxtsc",
@@ -10,7 +10,7 @@
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
+  "license": "MIT",
   "type": "commonjs",
   "types": "out/index.d.ts",
   "files": [

@@ -1,0 +1,40 @@
+## rbxts-jest ##
+
+rbxts-jest is a testing library made for Roblox-TS
+
+### Examples ###
+```ts
+import { test, expect, runTests } from "@rbxts/rbxts-jest";
+
+test("add", () => {
+    const result = 2 + 2;
+    expect(result).toBe(4);
+});
+
+
+runTests();
+```
+
+### Additionally ###
+If you want to write your tests in another folder (not in src/server, src/client or src/shared), but rather in src/tests/server, src/tests/client, src/tests/shared, then you'll have to add this into your default.project.json
+
+ServerScriptService:
+```json
+"Tests": {
+	"$path": "out/tests/server"
+}
+```
+
+StarterPlayerScripts:
+```json
+"Tests": {
+	"$path": "out/tests/client"
+}
+```
+
+ReplicatedStorage:
+```json
+"Tests": {
+	"$path": "out/tests/shared"
+}
+```
