@@ -16,7 +16,7 @@ runTests();
 ```
 
 ### Additionally ###
-If you want to write your tests in another folder (not in src/server, src/client or src/shared), but rather in src/tests/server, src/tests/client, src/tests/shared, then you'll have to add this into your default.project.json
+If you want to write your tests in another folder (not in src/server, src/client or src/shared), for example in src/tests/server, src/tests/client, src/tests/shared, then you'll have to add this into your default.project.json
 
 ServerScriptService:
 ```json
