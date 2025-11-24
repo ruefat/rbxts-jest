@@ -38,3 +38,6 @@ ReplicatedStorage:
 	"$path": "out/tests/shared"
 }
 ```
+
+### Note ###
+You'll have to run the tests in Roblox-Studio / Start the game. Unfortunately you currently can't run the tests in VSCode by running `npm run test` or something like this.
