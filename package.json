@@ -1,6 +1,6 @@
 {
   "name": "@rbxts/rbxts-jest",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "description": "rbxts-jest is a testing library for Roblox-TS",
   "main": "out/init.lua",
   "scripts": {
